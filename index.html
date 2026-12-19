@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BA → Tech Lead Roadmap (Mức 2 • 28 Tuần)</title>
+  <meta name="description" content="Trang tài liệu & tracker tương tác lộ trình Business Analysis cho Backend Developer (Mức 2: Tech Lead / Architect) — 28 tuần, 56 phiên học, 84 bài tập, 7 artifacts & 10 sách O'Reilly." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23059669'/%3E%3Cstop offset='1' stop-color='%230d9488'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Cpath d='M9 21V11h5a3 3 0 0 1 0 6h-5m5 0h2a3 3 0 0 1 0 6H9' stroke='white' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Sticky Docusaurus Navbar -->
+  <header class="navbar" role="banner">
+    <div class="navbar-inner">
+      <div class="nav-left">
+        <button type="button" class="btn btn-ghost btn-icon mobile-menu-btn" id="mobile-menu-btn" aria-label="Mở menu điều hướng">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+        <a href="#/" class="brand" aria-label="Trang chủ BA Tech Lead Roadmap">
+          <span class="brand-logo" aria-hidden="true">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </span>
+          <span>BA → Tech Lead</span>
+          <span class="brand-pill">Mức 2 • 28W</span>
+        </a>
+        <nav class="nav-links" aria-label="Menu chính">
+          <a href="#/" class="nav-link" data-nav="home">Tổng quan</a>
+          <a href="#/dashboard" class="nav-link" data-nav="dashboard">Dashboard</a>
+          <a href="#/roadmap" class="nav-link" data-nav="roadmap">Lộ trình</a>
+          <a href="#/sessions" class="nav-link" data-nav="sessions">56 Phiên</a>
+          <a href="#/exercises" class="nav-link" data-nav="exercises">84 Bài tập</a>
+          <a href="#/artifacts" class="nav-link" data-nav="artifacts">7 Artifacts</a>
+          <a href="#/books" class="nav-link" data-nav="books">10 Sách</a>
+        </nav>
+      </div>
+      <div class="nav-right">
+        <button type="button" class="search-trigger" id="search-trigger" aria-label="Tìm kiếm nhanh">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="st-text">Tìm kiếm tài liệu...</span>
+          <kbd class="kbd">Ctrl K</kbd>
+        </button>
+        <button type="button" class="nav-progress-chip" id="nav-progress-chip" title="Xem Dashboard tiến độ">0.0% • 0/56</button>
+        <a href="#/settings" class="btn btn-ghost btn-icon" title="Sao lưu &amp; Xuất bản GitHub Pages" aria-label="Cài đặt">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+        </a>
+        <button type="button" class="btn btn-ghost btn-icon" id="theme-toggle" title="Chuyển chế độ Sáng / Tối" aria-label="Đổi giao diện Sáng / Tối"></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Sidebar Backdrop -->
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <!-- Docusaurus 3-Column Layout Shell -->
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Mục lục tài liệu">
+      <div id="sidebar-content"></div>
+    </aside>
+
+    <div class="main-wrap">
+      <main class="main-content" id="main-content" role="main"></main>
+    </div>
+
+    <aside class="toc" id="toc-panel" aria-label="Trong trang này"></aside>
+  </div>
+
+  <!-- Command Palette Search Modal (Ctrl+K) -->
+  <div class="modal-overlay" id="cmd-modal" role="dialog" aria-modal="true" aria-label="Tìm kiếm nhanh">
+    <div class="cmd-dialog">
+      <div class="cmd-input-row">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--fg-muted)"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" class="cmd-input" id="cmd-input" placeholder="Tìm tuần học, DDD, Saga, C4, ADR, bài tập, sách O'Reilly..." autocomplete="off" />
+        <kbd class="badge badge-muted font-mono" style="font-size:0.68rem">ESC</kbd>
+      </div>
+      <div class="cmd-results" id="cmd-results"></div>
+      <div class="cmd-footer">
+        <span>Mẹo: Gõ mã bài tập (<code class="inline-code">W20-BT2</code>), artifact (<code class="inline-code">CAP-01</code>) hoặc chủ đề</span>
+        <span>↑↓ di chuyển • ↵ mở</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Stack -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
